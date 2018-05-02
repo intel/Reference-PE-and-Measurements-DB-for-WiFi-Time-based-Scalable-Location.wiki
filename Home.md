@@ -1,0 +1,4 @@
+Welcome to the Reference-PE-and-Measurements-DB-for-WiFi-Time-based-Scalable-Location wiki!
+
+This project implements a reference positioning engine (PE) that may be used for the development and performance evaluation of passive, time-delay based, Wi-Fi scalable location systems.
+The PE Matlab code is provided along with a database of time-delay measurements,  which consists of fine-time measurements (FTM) timestamps collected in an indoor Wi-Fi venue. The reference PE demonstrates the usage of the database and enables to analyze the performance of the PE using the additional information included in the database files.
